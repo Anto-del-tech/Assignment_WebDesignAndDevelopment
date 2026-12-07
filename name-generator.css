@@ -1,0 +1,554 @@
+/* =========================
+   GENERATOR PAGE
+========================= */
+
+.generator-page {
+    background-color: #fffaf3;
+    font-family: "Fredoka", sans-serif;
+    color: #52677d;
+    padding: 60px 20px;
+    min-height: 80vh;
+}
+
+
+/* =========================
+   PAGE HEADING
+========================= */
+
+.generator-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.generator-decoration {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.generator-heading h1 {
+    color: #d2ab40;
+    font-size: 45px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.generator-heading p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   GENERATOR CARD
+========================= */
+
+.generator-card {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 35px;
+
+    background-color: white;
+    border: 1px solid #eee3d5;
+    border-radius: 25px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+}
+
+.generator-card h2 {
+    color: #8060a8;
+    font-size: 23px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   PLUSHIE SELECTION
+========================= */
+
+.plushie-options {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.plushie-option {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 20px 10px;
+
+    background-color: white;
+    border: 2px solid #e5ddec;
+    border-radius: 15px;
+
+    color: #8060a8;
+    font-size: 17px;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.plushie-option input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.plushie-option span {
+    font-size: 45px;
+}
+
+.plushie-option:hover {
+    background-color: #f3edf9;
+    transform: translateY(-3px);
+}
+
+.plushie-option:has(input:checked) {
+    background-color: #f3edf9;
+    border-color: #8060a8;
+}
+
+.plushie-option:focus-within {
+    outline: 2px solid #8060a8;
+    outline-offset: 3px;
+}
+
+
+/* =========================
+   PERSONALITY
+========================= */
+
+.personality-group {
+    margin-bottom: 25px;
+}
+
+.personality-group label {
+    display: block;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.personality-group select {
+    width: 100%;
+    height: 52px;
+
+    padding: 0 15px;
+
+    background-color: white;
+    border: 1px solid #d8cbe3;
+    border-radius: 10px;
+
+    color: #52677d;
+    font-family: inherit;
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+.personality-group select:focus {
+    outline: 2px solid #8060a8;
+}
+
+
+/* =========================
+   GENERATE BUTTON
+========================= */
+
+.generate-button {
+    width: 100%;
+    padding: 16px;
+
+    background-color: #8060a8;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.generate-button:hover {
+    background-color: #67468e;
+    transform: translateY(-2px);
+}
+
+.generate-button:active {
+    transform: scale(0.98);
+}
+
+
+/* =========================
+   GENERATED NAME
+========================= */
+
+.generator-result {
+    margin-top: 30px;
+    padding: 30px 20px;
+
+    background-color: #f3edf9;
+    border-radius: 20px;
+
+    text-align: center;
+}
+
+.generator-result p {
+    color: #8060a8;
+    font-size: 15px;
+}
+
+.generator-result h2 {
+    color: #8060a8;
+    font-size: 42px;
+    font-weight: 600;
+    margin: 20px 0;
+    overflow-wrap: anywhere;
+}
+
+
+/* NAME ANIMATION */
+
+.name-animation {
+    animation: revealName 0.4s ease;
+}
+
+@keyframes revealName {
+
+    from {
+        opacity: 0;
+        transform: scale(0.85);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+/* =========================
+   SAVE AND COPY BUTTONS
+========================= */
+
+.generator-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.generator-actions button {
+    padding: 10px 20px;
+
+    background-color: white;
+    color: #8060a8;
+
+    border: 1px solid #8060a8;
+    border-radius: 25px;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.generator-actions button:hover {
+    background-color: #8060a8;
+    color: white;
+}
+
+#generatorMessage {
+    color: #008b73;
+    margin-top: 15px;
+}
+
+#generatorMessage:empty {
+    display: none;
+}
+
+
+/* =========================
+   SAVED NAMES
+========================= */
+
+.saved-names-section {
+    max-width: 650px;
+    margin: 45px auto 0;
+}
+
+.saved-names-section h2 {
+    color: #d2ab40;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.saved-names-section>p {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.saved-name-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+
+    background-color: white;
+    border: 1px solid #eee3d5;
+    border-radius: 12px;
+
+    padding: 15px 20px;
+    margin-bottom: 12px;
+}
+
+.saved-name-item span {
+    color: #8060a8;
+    font-size: 18px;
+    overflow-wrap: anywhere;
+}
+
+.remove-name {
+    background-color: transparent;
+    color: #d85c7a;
+    border: none;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+.remove-name:hover {
+    text-decoration: underline;
+}
+
+.empty-names {
+    color: #999;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* =========================
+   BACK TO STORE
+========================= */
+
+.generator-back {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.generator-back a {
+    color: #8060a8;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.generator-back a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 600px) {
+
+    .generator-page {
+        padding: 40px 15px;
+    }
+
+    .generator-heading h1 {
+        font-size: 32px;
+    }
+
+    .generator-card {
+        padding: 20px;
+    }
+
+    .plushie-options {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .generator-result h2 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* =========================
+   GENERATOR FAQ
+========================= */
+
+.generator-faq {
+    max-width: 900px;
+    margin: 70px auto 0;
+}
+
+.faq-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.faq-heading h2 {
+    color: #d2ab40;
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.faq-heading p {
+    color: #52677d;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+
+/* FAQ CARD */
+
+.faq-item {
+    background-color: white;
+    border: 1px solid #e5ddec;
+    border-radius: 15px;
+
+    margin-bottom: 15px;
+    overflow: hidden;
+
+    transition: border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.faq-item:hover {
+    border-color: #8060a8;
+}
+
+.faq-item[open] {
+    border-color: #8060a8;
+    box-shadow: 0 4px 15px rgba(128, 96, 168, 0.08);
+}
+
+
+/* FAQ QUESTION */
+
+.faq-item summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    padding: 22px 25px;
+
+    color: #8060a8;
+    font-size: 19px;
+    font-weight: 500;
+
+    cursor: pointer;
+    list-style: none;
+
+    transition: background-color 0.2s ease;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary:hover {
+    background-color: #f3edf9;
+}
+
+
+/* PLUS AND MINUS ICON */
+
+.faq-item summary::after {
+    content: "+";
+    font-size: 28px;
+    font-weight: 400;
+    flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+
+/* FAQ ANSWER */
+
+.faq-answer {
+    padding: 0 25px 25px;
+
+    color: #52677d;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.faq-answer p {
+    margin-bottom: 15px;
+}
+
+.faq-answer p:last-child {
+    margin-bottom: 0;
+}
+
+.faq-answer ul,
+.faq-answer ol {
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+.faq-answer li {
+    margin-bottom: 8px;
+}
+
+
+/* PRO TIP */
+
+.faq-tip {
+    background-color: #f3edf9;
+    border-left: 4px solid #8060a8;
+    border-radius: 5px;
+
+    padding: 15px 20px;
+    margin-top: 20px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .generator-faq {
+        margin-top: 45px;
+    }
+
+    .faq-heading h2 {
+        font-size: 28px;
+    }
+
+    .faq-item summary {
+        font-size: 16px;
+        padding: 18px;
+    }
+
+    .faq-answer {
+        font-size: 15px;
+        padding: 0 18px 18px;
+    }
+
+}

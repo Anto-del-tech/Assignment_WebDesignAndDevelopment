@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us - Plushies Store</title>
+
+    <link rel="stylesheet" href="/Asignment/style.css">
+    <link rel="stylesheet" href="/Asignment/contact.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="contact-header">
+
+        <a href="/Asignment/main_page.html">
+            <img src="/Asignment/Images/Logo.png"
+                alt="Plushies Store Logo">
+        </a>
+
+    </header>
+
+
+    <!-- CONTACT PAGE -->
+    <main class="contact-page">
+
+        <!-- Page heading -->
+        <div class="contact-heading">
+
+            <h1>Contact Us</h1>
+
+            <p>
+                We'd love to hear from you!
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+            <!-- CONTACT INFORMATION -->
+            <section class="contact-information">
+
+                <h2>Get in touch</h2>
+
+                <p class="contact-description">
+                    Have a question about our plushies?
+                    Our team is always happy to help!
+                </p>
+
+
+                <!-- Email -->
+                <div class="contact-detail">
+
+                    <h3>✉ Email</h3>
+
+                    <a href="mailto:hieudqth06526@gmail.com">
+                        hieudqth06526@gmail.com
+                    </a>
+
+                </div>
+
+
+                <!-- Phone -->
+                <div class="contact-detail">
+
+                    <h3>☎ Phone</h3>
+
+                    <a href="tel:+12125550148">
+                        212-555-0148
+                    </a>
+
+                </div>
+
+
+                <!-- Address -->
+                <div class="contact-detail">
+
+                    <h3>⌖ Address</h3>
+
+                    <p>128 Cotton Candy Lane</p>
+                    <p>Maplewood, NY 10001</p>
+
+                </div>
+
+
+                <!-- Business hours -->
+                <div class="contact-detail">
+
+                    <h3>◷ Business Hours</h3>
+
+                    <p>Monday - Friday</p>
+                    <p>9:00 AM - 5:00 PM</p>
+
+                </div>
+
+            </section>
+
+
+            <!-- CONTACT FORM -->
+            <section class="contact-form-section">
+
+                <h2>Send us a message</h2>
+
+                <form id="contactForm" novalidate>
+
+                    <!-- First and last name -->
+                    <div class="contact-form-row">
+
+                        <div class="contact-form-group">
+
+                            <label for="firstName">
+                                First Name
+                            </label>
+
+                            <input type="text"
+                                id="firstName"
+                                placeholder="First name"
+                                required>
+
+                        </div>
+
+
+                        <div class="contact-form-group">
+
+                            <label for="lastName">
+                                Last Name
+                            </label>
+
+                            <input type="text"
+                                id="lastName"
+                                placeholder="Last name"
+                                required>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="contact-form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input type="email"
+                            id="email"
+                            placeholder="Your email address"
+                            required>
+
+                    </div>
+
+
+                    <!-- Subject -->
+                    <div class="contact-form-group">
+
+                        <label for="subject">
+                            Subject
+                        </label>
+
+                        <select id="subject" required>
+
+                            <option value="">
+                                Select a subject
+                            </option>
+
+                            <option value="product">
+                                Product Inquiry
+                            </option>
+
+                            <option value="order">
+                                Order Inquiry
+                            </option>
+
+                            <option value="account">
+                                Account Support
+                            </option>
+
+                            <option value="feedback">
+                                Feedback
+                            </option>
+
+                            <option value="other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Message -->
+                    <div class="contact-form-group">
+
+                        <label for="message">
+                            Message
+                        </label>
+
+                        <textarea id="message"
+                            rows="6"
+                            placeholder="How can we help you?"
+                            required></textarea>
+
+                    </div>
+
+
+                    <!-- Error and success messages -->
+                    <p id="contactError"
+                        class="contact-error"
+                        role="alert"></p>
+
+                    <p id="contactSuccess"
+                        class="contact-success"
+                        role="status"></p>
+
+
+                    <!-- Submit button -->
+                    <button type="submit"
+                        class="contact-submit">
+
+                        SEND MESSAGE
+
+                        <span>→</span>
+
+                    </button>
+
+                </form>
+
+            </section>
+
+        </div>
+
+
+        <!-- Back to home -->
+        <div class="contact-back">
+
+            <a href="/Asignment/main_page.html">
+                ← Back to Home
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="store-footer">
+
+        <div class="footer-bottom">
+
+            <p>Plushies Store</p>
+            <p>128 Cotton Candy Lane</p>
+            <p>Maplewood, NY 10001</p>
+            <p>212-555-0148</p>
+
+            <p class="copyright">
+                &copy; 2026. Plushies Store
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="/Asignment/contact.js"></script>
+
+</body>
+
+</html>

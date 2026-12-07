@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cửa hàng</title>
+  <link rel="stylesheet" href="/Asignment/style.css">
+</head>
+<body>
+  <header>
+    <a href="/Asignment/index.html">🛍️ Cửa hàng</a>
+    <a href="/Asignment/cart.html">Giỏ hàng (<span id="cart-count">0</span>)</a>
+  </header>
+
+  <main>
+    <h1>Sản phẩm</h1>
+    <section id="grid" class="grid"></section>
+  </main>
+
+  <template id="product-card">
+    <article class="card">
+      <div class="emoji"></div>
+      <h3 class="name"></h3>
+      <p class="price"></p>
+      <button type="button">Thêm vào giỏ</button>
+    </article>
+  </template>
+
+  <script src="/Asignment/js/products.js"></script>
+  <script src="/Asignment/cart.js"></script>
+  <script src="/Asignment/main_page.js"></script>
+</body>
+</html>

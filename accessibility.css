@@ -1,0 +1,118 @@
+
+/* =========================
+   WEB ACCESSIBILITY PAGE
+========================= */
+
+.accessibility-page {
+    background-color: #ffffff;
+    font-family: "Fredoka", sans-serif;
+    color: #151515;
+    min-height: 70vh;
+}
+
+
+/* PAGE BANNER */
+
+.accessibility-banner {
+    width: 100%;
+    padding: 50px 20px;
+    background-color: #c6a6d9;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.accessibility-banner h1 {
+    margin: 0;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #151515;
+}
+
+
+/* MAIN CONTENT */
+
+.accessibility-content {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 30px 20px 70px;
+    box-sizing: border-box;
+}
+
+.accessibility-content h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 0 30px;
+    color: #151515;
+}
+
+.accessibility-content section {
+    margin-bottom: 25px;
+}
+
+.accessibility-content h3 {
+    font-size: 23px;
+    font-weight: 600;
+    margin: 0 0 18px;
+    color: #151515;
+}
+
+.accessibility-content p {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 0 0 16px;
+    color: #151515;
+}
+
+
+/* CONTACT LINKS */
+
+.accessibility-content a {
+    color: #8060a8;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+.accessibility-content a:hover {
+    color: #ed457e;
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.accessibility-content a:focus-visible {
+    outline: 3px solid #8060a8;
+    outline-offset: 4px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .accessibility-banner {
+        padding: 40px 20px;
+    }
+
+    .accessibility-banner h1 {
+        font-size: 36px;
+    }
+
+    .accessibility-content {
+        padding: 25px 20px 50px;
+    }
+
+    .accessibility-content h2 {
+        font-size: 28px;
+    }
+
+    .accessibility-content h3 {
+        font-size: 21px;
+    }
+
+    .accessibility-content p {
+        font-size: 16px;
+    }
+
+}

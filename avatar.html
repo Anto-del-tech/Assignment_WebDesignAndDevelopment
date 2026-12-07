@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customize Avatar</title>
+
+    <link rel="stylesheet" href="/Asignment/style.css">
+    <link rel="stylesheet" href="/Asignment/avatar.css">
+</head>
+
+<body>
+
+    <div class="avatar-container">
+
+        <h1>Make it yours! 🧸</h1>
+
+        <p class="subtitle">
+            Would you like to customize your avatar?
+        </p>
+
+        <!-- Avatar preview -->
+        <div class="avatar-preview">
+            <img id="avatarPreview" src="" alt="Avatar preview">
+            <span id="defaultAvatar">👤</span>
+        </div>
+
+        <!-- Upload image -->
+        <label for="avatarInput" class="upload-button">
+            Choose an image
+        </label>
+
+        <input
+            type="file"
+            id="avatarInput"
+            accept="image/png, image/jpeg, image/webp"
+            hidden
+        >
+
+        <p class="avatar-hint">
+            PNG, JPG or WEBP. Maximum size: 2 MB.
+        </p>
+
+        <p class="error" id="errorMessage"></p>
+
+        <button type="button" id="saveAvatar">
+            Save avatar
+        </button>
+
+        <button type="button" id="skipAvatar">
+            Maybe later
+        </button>
+
+    </div>
+
+    <script src="/Asignment/avatar.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plushies Store - Main Page</title>
+    <link rel="stylesheet" href="/Asignment/style.css">
+</head>
+
+<body>
+
+    <header class="store-header">
+
+        <!-- First row -->
+        <div class="header-top">
+
+            <!-- Search -->
+
+            <!-- HEADER SEARCH -->
+            <div class="header-search">
+
+                <input type="text" id="headerSearch" placeholder="WHAT WOULD YOU LIKE TO SNUGGLE?"
+                    autocomplete="off" aria-label="Search plushies">
+
+                <!-- CLEAR SEARCH BUTTON -->
+                <button type="button" id="clearSearch" class="clear-search" aria-label="Clear search"
+                    hidden>
+                    ×
+                </button>
+
+                <!-- SEARCH BUTTON -->
+                <button type="button" id="searchButton" aria-label="Search">
+                    ⌕
+                </button>
+
+                <!-- SEARCH DROPDOWN -->
+                <div class="search-dropdown" id="searchDropdown" hidden>
+
+                    <div class="search-dropdown-content">
+
+                        <!-- SUGGESTIONS -->
+                        <div class="search-suggestions">
+
+                            <h3>SUGGESTIONS</h3>
+
+                            <div id="suggestionList"></div>
+
+                        </div>
+
+                        <!-- PRODUCT PREVIEWS -->
+                        <div class="search-products">
+
+                            <h3>PRODUCTS</h3>
+
+                            <div id="searchProductList"></div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- NO RESULTS -->
+                    <p id="searchNoResults" hidden>
+
+                        No plushies found.
+
+                    </p>
+
+                    <!-- VIEW ALL RESULTS -->
+                    <button type="button" id="viewSearchResults">
+
+                        View All Results →
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Logo -->
+            <a href="main_page.html" class="store-logo">
+                <img src="/Asignment/Images/Logo.png" alt="Logo">
+            </a>
+
+            <!-- Right side -->
+            <div class="header-right">
+
+                <div class="help-menu">
+                    <a id="greetingUsername">HELLO, GUEST</a>
+                </div>
+
+                <!-- User profile -->
+                <div class="profile-menu">
+                    <button class="profile-button" id="profileButton" aria-label="User profile">
+                        <span id="avatarFallback">
+                            <img src="/Asignment/Images/user icon.png" alt="Default avatar">
+                        </span>
+                        <img id="profileAvatar" alt="Profile picture">
+                    </button>
+
+                    <div class="profile-dropdown">
+                        <p id="usernameDisplay"></p>
+                        <button id="logoutButton">Logout</button>
+                    </div>
+                </div>
+
+                <!-- Shopping bag -->
+                <button class="cart-icon" id="cartButton" aria-label="Shopping cart">
+                    🛍
+                </button>
+
+            </div>
+        </div>
+
+        <!-- Second row: Navigation -->
+        
+<!-- Second row: Navigation -->
+<nav class="category-nav">
+
+    <!-- Series -->
+    <div class="nav-item">
+
+        <a href="#products" data-category="SERIES">
+            SERIES <span>⌄</span>
+        </a>
+
+        <div class="nav-dropdown">
+
+            <a href="#products" data-series="live-of-life">
+                LIVE OF LIFE
+            </a>
+
+        </div>
+    </div>
+
+    <!-- Animals -->
+    <div class="nav-item">
+
+        <a href="#products" data-category="ANIMALS">
+            ANIMALS <span>⌄</span>
+        </a>
+
+        <div class="nav-dropdown">
+
+            <a href="#products" data-category="ANIMALS" data-type="bears">
+                BEARS
+            </a>
+
+            <a href="#products" data-category="ANIMALS" data-type="bunnies">
+                BUNNIES
+            </a>
+
+            <a href="#products" data-category="ANIMALS" data-type="cats">
+                CATS
+            </a>
+
+            <a href="#products" data-category="ANIMALS" data-type="dogs">
+                DOGS
+            </a>
+
+            <a href="#products" data-category="ANIMALS" data-type="dinosaurs">
+                DINOSAURS
+            </a>
+
+        </div>
+    </div>
+
+    <!-- Food -->
+    <div class="nav-item">
+
+        <a href="#products" data-category="FOOD">
+            FOOD <span>⌄</span>
+        </a>
+
+        <div class="nav-dropdown">
+
+            <a href="#products" data-category="FOOD">
+                ALL FOOD
+            </a>
+
+            <a href="#products" data-category="FOOD" data-type="bread">
+                BREAD
+            </a>
+
+            <a href="#products" data-category="FOOD" data-type="pizza">
+                PIZZA
+            </a>
+
+            <a href="#products" data-category="FOOD" data-type="chicken">
+                CHICKEN
+            </a>
+
+        </div>
+    </div>
+
+    <!-- Fruit and vegetables -->
+    <div class="nav-item">
+
+        <a href="#products" data-category="FRUIT/VEGGIES">
+            FRUIT/VEGGIES <span>⌄</span>
+        </a>
+
+        <div class="nav-dropdown">
+
+            <a href="#products" data-category="FRUIT/VEGGIES" data-type="apples">
+                APPLES
+            </a>
+
+            <a href="#products" data-category="FRUIT/VEGGIES" data-type="pumpkin">
+                PUMPKIN
+            </a>
+
+            <a href="#products" data-category="FRUIT/VEGGIES" data-type="broccoli">
+                BROCCOLI
+            </a>
+
+        </div>
+    </div>
+
+    <!-- Holiday -->
+    <div class="nav-item">
+
+        <a href="#products" data-category="HOLIDAY">
+            HOLIDAY <span></span>
+        </a>
+
+    </div>
+
+    <!-- Resources -->
+    <div class="nav-item">
+
+        <a href="#contact">
+            RESOURCES <span>⌄</span>
+        </a>
+
+        <div class="nav-dropdown">
+            <a href="/Asignment/contact.html">
+                CONTACT US
+            </a>
+
+            <a href="/Asignment/name-generator.html">
+                PLUSHIES NAME GENERATOR
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+    </header>
+
+    <!-- HERO / BANNER -->
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+
+                <!-- HERO BANNER -->
+                <section class="hero-banner">
+                    <img src="/Asignment/Images/Image-banner.png" alt="Seasonal plushie collection"
+                        class="banner-image">
+                </section>
+            </div>
+
+            <div class="hero-image">
+            </div>
+        </section>
+
+        <!-- PRODUCTS -->
+        <section class="products-section" id="products">
+            <!-- Decorative wave -->
+            <div class="product-wave"></div>
+            <!-- Section heading -->
+            <div class="product-tools">
+                <div class="product-heading">
+                    <h2 id="productTitle">Best Sellers</h2>
+                    <p id="productSubtitle">Our most popular plushies</p>
+                </div>
+
+                <button type="button" class="view-all" id="viewAllButton">
+                    View All
+                </button>
+            </div>
+
+            <!-- Product carousel -->
+            <div class="product-carousel">
+
+                <div class="product-list" id="productList">
+                    <!-- Products will be displayed by JavaScript -->
+                </div>
+
+                <button class="next-products" id="nextProducts">
+                    &#10095;
+                </button>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- =========================
+          FOOTER
+========================== -->
+
+    <footer class="store-footer" id="contact">
+
+        <div class="footer-container">
+
+            <!-- Column 1: Store information -->
+            <div class="footer-column footer-brand">
+
+                <a href="/Asignment/main_page.html">
+                    <img src="/Asignment/Images/Logo.png" alt="Plushies Store Logo" class="footer-logo">
+                </a>
+
+                <div class="footer-address">
+                    <strong>Plushies Store</strong>
+                    <p>128 Cotton Candy Lane</p>
+                    <p>Maplewood, NY 10001</p>
+                    <p>212-555-0148</p>
+
+                    <a href="mailto:hieudqth06526@gmail.com">
+                        hieudqth06526@gmail.com
+                    </a>
+
+                    <a href="/Asignment/main_page.html">
+                        plushiesstore.example
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Column 2: Support -->
+            <div class="footer-column">
+                <h3>SUPPORT</h3>
+                <ul>
+                    <li>
+                        <a href="/Asignment/contact.html">Contact Us</a>
+                    </li>
+                </ul>
+
+            </div>
+
+            <!-- Column 3: About -->
+            <div class="footer-column">
+
+                <h3>ABOUT</h3>
+
+                <ul>
+                    <li><a href="/Asignment/name-generator.html">PLUSIES NAME GENERATOR</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Column 4: Policies -->
+            <div class="footer-column">
+
+                <h3>POLICIES</h3>
+
+                <ul>
+                    <li><a href="/Asignment/accessibility.html">Web Accessibility</a></li>
+                    <li><a href="/Asignment/terms.html">Terms of Service</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <!-- Divider -->
+        <hr class="footer-divider">
+
+        <!-- Bottom footer -->
+        <div class="footer-bottom">
+
+            <p>Plushies Store</p>
+            <p>128 Cotton Candy Lane</p>
+            <p>Maplewood, NY 10001</p>
+            <p>212-555-0148</p>
+
+            <p class="copyright">
+                &copy; 2026. Plushies Store
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="/Asignment/product.js"></script>
+    <script src="/Asignment/main_page.js"></script>
+</body>
+
+</html>
